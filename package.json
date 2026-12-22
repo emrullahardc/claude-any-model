@@ -1,0 +1,19 @@
+{
+  "name": "claude-any-model",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Run Claude Code on Gemini, OpenAI compatible services and local models",
+  "type": "module",
+  "bin": {
+    "claude-any": "src/cli.ts"
+  },
+  "scripts": {
+    "check": "prettier --check . && tsc && bun test",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}
