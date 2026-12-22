@@ -65,8 +65,6 @@ You do not have to sign in to Claude. There is no need to run `claude` on its ow
 
 ### 4. Download this project
 
-The repository is private, so your GitHub account must have been given access, and this computer must be signed in to GitHub. If you use the [GitHub CLI](https://cli.github.com), `gh auth login` does the sign-in.
-
 Choose a folder where the project can stay. The command you install in the next step points to this folder, so it stops working if you move or delete it.
 
 ```sh
@@ -271,9 +269,6 @@ echo 'export PATH="$HOME/.bun/bin:$PATH"' >> ~/.zshrc
 ```
 
 On Linux with bash, write `~/.bashrc` instead of `~/.zshrc`. Open a new terminal. If it still fails, run `bun pm bin -g`; it prints the folder that must be in `PATH`. Also make sure you ran `bun link` and did not move the project folder.
-
-**`Repository not found` while cloning**
-Your GitHub account has no access, or this computer is signed in with another account. Ask the owner for access.
 
 **`Executable not found in $PATH: "claude"`**
 Claude Code is not installed. Do step 3 of [Install](#install).
